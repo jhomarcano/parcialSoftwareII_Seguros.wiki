@@ -8,7 +8,7 @@
 <img width="692" height="544" alt="diagramaSeguros" src="https://github.com/user-attachments/assets/0c9a9a5d-f758-46cf-8a74-d4ff1d6b9c58" />
 
 ## Querrys
-'''
+´´´
 -- =====================================================================
 -- Esquema de la base de datos de seguros (PostgreSQL)
 --
@@ -67,5 +67,7 @@ INSERT INTO asegurado (identificacion, nombre, correo_electronico) VALUES
     ('1005', 'Sofia Martinez',  'sofia.martinez@correo.com')
 ON CONFLICT (identificacion) DO NOTHING;
 
-'''
+´´´
+
+
 ## Video
