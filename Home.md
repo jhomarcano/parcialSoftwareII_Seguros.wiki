@@ -1,5 +1,6 @@
 ## Diagrama Arquitectura Hexagonal
-<img width="2667" height="941" alt="Diagramahexagonal_Seguros" src="https://github.com/user-attachments/assets/3deb0b4c-d812-4dc4-a1a0-ce1e3e23645b" />
+<img width="2026" height="823" alt="DiagramaHexagonal_Software" src="https://github.com/user-attachments/assets/0a2cd673-6e85-4835-b1a8-c0217517561b" />
+
 
 
 ## Diagrama de clases
