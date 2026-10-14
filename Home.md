@@ -66,6 +66,4 @@ INSERT INTO asegurado (identificacion, nombre, correo_electronico) VALUES
     ('1004', 'Andres Lopez',    'andres.lopez@correo.com'),
     ('1005', 'Sofia Martinez',  'sofia.martinez@correo.com')
 ON CONFLICT (identificacion) DO NOTHING;
-
-
 ## Video
