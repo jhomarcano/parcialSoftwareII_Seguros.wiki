@@ -4,8 +4,7 @@
 
 
 ## Diagrama de clases
-
-<img width="692" height="544" alt="diagramaSeguros" src="https://github.com/user-attachments/assets/0c9a9a5d-f758-46cf-8a74-d4ff1d6b9c58" />
+<img width="692" height="544" alt="diagramaSeguros" src="https://github.com/user-attachments/assets/376ce878-28ea-4d9a-accd-99558fdc9854" />
 
 ## Querrys
 ```
