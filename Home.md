@@ -67,8 +67,9 @@ INSERT INTO asegurado (identificacion, nombre, correo_electronico) VALUES
 ON CONFLICT (identificacion) DO NOTHING;
 
 ```
+## JavaDoc
 
-
+   [Ver documentación JavaDoc](https://jhomarcano.github.io/parcialSoftwareII_Seguros/)
 ## Video
 
 https://youtu.be/N_2iahFqLo0
