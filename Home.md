@@ -1,12 +1,10 @@
 ## Diagrama Arquitectura Hexagonal
 <img width="2026" height="823" alt="DiagramaHexagonal_Software" src="https://github.com/user-attachments/assets/0a2cd673-6e85-4835-b1a8-c0217517561b" />
 
-
-
 ## Diagrama de clases
 <img width="692" height="544" alt="diagramaSeguros" src="https://github.com/user-attachments/assets/376ce878-28ea-4d9a-accd-99558fdc9854" />
 
-## Querrys
+## Queries
 ```
 -- =====================================================================
 -- Esquema de la base de datos de seguros (PostgreSQL)
@@ -67,9 +65,11 @@ INSERT INTO asegurado (identificacion, nombre, correo_electronico) VALUES
 ON CONFLICT (identificacion) DO NOTHING;
 
 ```
+
 ## JavaDoc
 
    [Ver documentación JavaDoc](https://jhomarcano.github.io/parcialSoftwareII_Seguros/)
+
 ## Video
 
 https://youtu.be/N_2iahFqLo0
