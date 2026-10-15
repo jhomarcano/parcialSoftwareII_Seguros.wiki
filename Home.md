@@ -70,3 +70,5 @@ ON CONFLICT (identificacion) DO NOTHING;
 
 
 ## Video
+
+https://youtu.be/N_2iahFqLo0
